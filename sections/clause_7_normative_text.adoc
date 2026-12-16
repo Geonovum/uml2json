@@ -1110,12 +1110,12 @@ include::../requirements/jsonfg/REQ002.adoc[]
 |===
 | UML class | JSON Schema reference
 |GM_Point |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/Point
-|GM_Curve |https://schemas.opengis.net/json-fg/geometry-object.json
-|GM_Surface |https://schemas.opengis.net/json-fg/geometry-object.json
+|GM_Curve |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/LineString, https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/CircularString, https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/CompoundCurve
+|GM_Surface |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/Polygon, https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/CurvePolygon
 |GM_Solid |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/Polyhedron
 |GM_MultiPoint |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiPoint
-|GM_MultiCurve |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiCurve
-|GM_MultiSurface |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiSurface
+|GM_MultiCurve |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiLineString, https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiCurve
+|GM_MultiSurface |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiPolygon, https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiSurface
 |GM_MultiSolid |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiPolyhedron
 |GM_Aggregate |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/GeometryCollection
 |GM_Object |https://schemas.opengis.net/json-fg/geometry-object.json
@@ -1125,8 +1125,6 @@ include::../requirements/jsonfg/REQ002.adoc[]
 NOTE: <<table_iso19107_types_place_member>> uses geometry types defined by <<ref_iso19107>>. While this specification does not define mapping tables for newer versions of ISO 19107, application schemas may use geometry types from a newer version of ISO 19107. The mappings would then need to be adjusted accordingly (finding correct replacements for the types mentioned in the first column of the table).
 
 NOTE: For geometry typed properties that are not mapped to the "place" top-level member, a suitable mapping needs to be defined, as explained in <<jsonschema_req_core_external_types>>.
-
-NOTE: The JSON Schema implementations for GM_Curve and GM_Surface is https://schemas.opengis.net/json-fg/geometry-object.json, because the JSON-FG schemas do not provide more specific schema definitions that restrict geometries to the relevant curve and surface geometry types. Instance data will use one of the suitable encodings for GM_Curve and GM_Surface. For GM_Curve, that is one of CompoundCurve, LineString, CircularString, and CustomCurve, while for GM_Surface, that is one of CurvePolygon, Polygon, and CustomSurface.
 
 
 [[jsonschema_req_jsonfg_primary_geometry]]

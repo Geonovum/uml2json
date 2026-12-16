@@ -156,7 +156,10 @@
                   "type": "null"
                 },
                 {
-                  "$ref": "https://schemas.opengis.net/json-fg/geometry-object.json"
+                  "$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/Polygon"
+                },
+                {
+                  "$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/CurvePolygon"
                 }
               ]
             },

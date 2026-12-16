@@ -2,6 +2,9 @@
 ====
 [%metadata]
 identifier:: http://www.opengis.net/spec/uml2json/1.0/req/jsonfg/iso19107-types-for-place-member
-statement:: If a UML property is encoded in JSON Schema, in the "place" top-level member of a JSON object that represents a type with identity, and the value type is one of the ISO 19107 geometry types listed in the first column of <<table_iso19107_types_place_member>>, then the JSON schema definition in the second column of that table shall be used in the JSON Schema definition of the property.
+statement:: If a UML property is encoded in JSON Schema, in the "place" top-level member of a JSON object that represents a type with identity, and the value type is one of the ISO 19107 geometry types listed in the first column of <<table_iso19107_types_place_member>>, then the JSON Schema definition of the property depends upon the JSON Schema definitions listed in the second column of that table:
+
+* If a single JSON Schema definition is provided, then it shall be used in the JSON Schema definition of the property.
+* If multiple JSON Schema definitions are provided, then a "oneOf" shall be added to the JSON Schema definition of the property, with one "$ref" per JSON Schema definition. 
 
 ====
