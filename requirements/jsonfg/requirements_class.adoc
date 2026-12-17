@@ -5,7 +5,7 @@ identifier:: http://www.opengis.net/spec/uml2json/1.0/req/jsonfg
 target:: JSON (Schema) documents
 
 inherit:: http://www.opengis.net/spec/uml2json/1.0/req/geojson-formats
-inherit:: http://www.opengis.net/spec/json-fg-1/0.1/req/core
+inherit:: http://www.opengis.net/spec/json-fg-1/1.0/req/core
 
 requirement:: http://www.opengis.net/spec/uml2json/1.0/req/jsonfg/common-base
 requirement:: http://www.opengis.net/spec/uml2json/1.0/req/jsonfg/iso19107-types-for-place-member
