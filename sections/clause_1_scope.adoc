@@ -4,6 +4,6 @@ This document defines requirements for encoding application schemas in UML, whic
 
 * a plain JSON encoding;
 * a GeoJSON-compliant encoding; and
-* a JSON encoding compliant to JSON-FG 0.1
+* a JSON encoding compliant to JSON-FG 1.0
 
 Additional requirements classes support encoding choices for unions, code list valued properties, property values given by reference, and entity types.

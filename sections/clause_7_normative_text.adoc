@@ -1096,7 +1096,7 @@ include::../requirements/jsonfg/REQ001.adoc[]
 
 NOTE: No common base schema is defined for object types. Such types need to be transformed to feature types if they should be encoded as JSON-FG features.
 
-An example of encoding feature types with a common base schema is given in <<jsonschema_req_geojson_common_base>>. It can easily be adapted to match xref:http://www.opengis.net/spec/uml2json/1.0/req/jsonfg/common-base[style=id%] by exchanging "https://geojson.org/schema/Feature.json" with "https://beta.schemas.opengis.net/json-fg/feature.json".
+An example of encoding feature types with a common base schema is given in <<jsonschema_req_geojson_common_base>>. It can easily be adapted to match xref:http://www.opengis.net/spec/uml2json/1.0/req/jsonfg/common-base[style=id%] by exchanging "https://geojson.org/schema/Feature.json" with "https://schemas.opengis.net/json-fg/feature.json".
 
 
 [[jsonschema_req_jsonfg_iso19107_types]]
@@ -1109,22 +1109,24 @@ include::../requirements/jsonfg/REQ002.adoc[]
 [width="90%",options="header"]
 |===
 | UML class | JSON Schema reference
-|GM_Point |https://beta.schemas.opengis.net/json-fg/geometry-objects.json#/$defs/Point
-|GM_Curve |https://beta.schemas.opengis.net/json-fg/geometry-objects.json#/$defs/LineString
-|GM_Surface |https://beta.schemas.opengis.net/json-fg/geometry-objects.json#/$defs/Polygon
-|GM_Solid |https://beta.schemas.opengis.net/json-fg/geometry-objects.json#/$defs/Polyhedron
-|GM_MultiPoint |https://beta.schemas.opengis.net/json-fg/geometry-objects.json#/$defs/MultiPoint
-|GM_MultiCurve |https://beta.schemas.opengis.net/json-fg/geometry-objects.json#/$defs/MultiLineString
-|GM_MultiSurface |https://beta.schemas.opengis.net/json-fg/geometry-objects.json#/$defs/MultiPolygon
-|GM_MultiSolid |https://beta.schemas.opengis.net/json-fg/geometry-objects.json#/$defs/MultiPolyhedron
-|GM_Aggregate |https://beta.schemas.opengis.net/json-fg/geometry-objects.json#/$defs/GeometryCollection
-|GM_Object |https://beta.schemas.opengis.net/json-fg/geometry.json
+|GM_Point |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/Point
+|GM_Curve |https://bp.schemas.opengis.net/24-017r1/uml2json/1.0/schema_definitions.json#/$defs/CurveInJSONFG
+|GM_Surface |https://bp.schemas.opengis.net/24-017r1/uml2json/1.0/schema_definitions.json#/$defs/SurfaceInJSONFG
+|GM_Solid |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/Polyhedron
+|GM_MultiPoint |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiPoint
+|GM_MultiCurve |https://bp.schemas.opengis.net/24-017r1/uml2json/1.0/schema_definitions.json#/$defs/MultiCurveInJSONFG
+|GM_MultiSurface |https://bp.schemas.opengis.net/24-017r1/uml2json/1.0/schema_definitions.json#/$defs/MultiSurfaceInJSONFG
+|GM_MultiSolid |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiPolyhedron
+|GM_Aggregate |https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/GeometryCollection
+|GM_Object |https://schemas.opengis.net/json-fg/geometry-object.json
 
 |===
 
 NOTE: <<table_iso19107_types_place_member>> uses geometry types defined by <<ref_iso19107>>. While this specification does not define mapping tables for newer versions of ISO 19107, application schemas may use geometry types from a newer version of ISO 19107. The mappings would then need to be adjusted accordingly (finding correct replacements for the types mentioned in the first column of the table).
 
 NOTE: For geometry typed properties that are not mapped to the "place" top-level member, a suitable mapping needs to be defined, as explained in <<jsonschema_req_core_external_types>>.
+
+NOTE: The mappings for GM_Curve, GM_MultiCurve, GM_Surface, and GM_MultiSurface use specific JSON Schema definitions that are contained in the JSON Schema defined by this OGC Best Practice (see <<annex_uml2json_schema_definition>>). The reason is that JSON-FG itself does not provide a suitable JSON Schema definition for the implementation of these types. Rather, a choice (via "oneOf") between multiple JSON-FG JSON Schema definitions is required to cover the relevant cases - which is what the JSON Schema definitions defined by this OGC Best Practice implement.
 
 
 [[jsonschema_req_jsonfg_primary_geometry]]
@@ -1162,7 +1164,7 @@ image::figures/example_primary_geometry_2.png[align="center"]
                   "type": "null"
                 },
                 {
-                  "$ref": "https://beta.schemas.opengis.net/json-fg/geometry-objects.json#/$defs/Polyhedron"
+                  "$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/Polyhedron"
                 }
               ]
             }
@@ -1197,7 +1199,7 @@ image::figures/example_primary_instant.png[align="center"]
       "$anchor": "Building_Core",
       "allOf": [
         {
-          "$ref": "https://beta.schemas.opengis.net/json-fg/feature.json"
+          "$ref": "https://schemas.opengis.net/json-fg/feature.json"
         },
         {
           "type": "object"

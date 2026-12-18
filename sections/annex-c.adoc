@@ -3,7 +3,9 @@
 [[annex_uml2json_schema_definition]]
 == JSON Schema definitions
 
-The following JSON Schema defines the schema for link object and measure, which are used in this specification.
+The following JSON Schema contains definitions which are used in this specification.
+
+NOTE: The definitions were introduced, because no other authoritative source provided such definitions at the time when this OGC Best Practice was developed.
 
 [[annex_c_schema_definitions]]
 .JSON Schema for link object and measure

@@ -81,7 +81,7 @@
                   "unit": "m"
                 },
                 "extent": {
-                  "$ref": "https://beta.schemas.opengis.net/json-fg/geometry-objects.json#/$defs/Polyhedron"
+                  "$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/Polyhedron"
                 },
                 "belongsTo": {
                   "type": "array",

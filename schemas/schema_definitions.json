@@ -50,6 +50,43 @@
         "value": {"type": "number"},
         "uom": {"type": "string"}
       }
+    },
+    "CurveInJSONFG": {
+      "$anchor": "CurveInJSONFG",
+      "title": "GM_Curve in JSON-FG",
+      "description": "Implementation of GM_Curve in JSON-FG",
+      "oneOf": [
+        {"$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/LineString"},
+        {"$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/CircularString"},
+        {"$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/CompoundCurve"}
+      ]
+    },
+    "SurfaceInJSONFG": {
+      "$anchor": "SurfaceInJSONFG",
+      "title": "GM_Surface in JSON-FG",
+      "description": "Implementation of GM_Surface in JSON-FG",
+      "oneOf": [
+        {"$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/Polygon"},
+        {"$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/CurvePolygon"}
+      ]
+    },
+    "MultiCurveInJSONFG": {
+      "$anchor": "MultiCurveInJSONFG",
+      "title": "GM_MultiCurve in JSON-FG",
+      "description": "Implementation of GM_MultiCurve in JSON-FG",
+      "oneOf": [
+        {"$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiLineString"},
+        {"$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiCurve"}
+      ]
+    },
+    "MultiSurfaceInJSONFG": {
+      "$anchor": "MultiSurfaceInJSONFG",
+      "title": "GM_MultiSurface in JSON-FG",
+      "description": "Implementation of GM_MultiSurface in JSON-FG",
+      "oneOf": [
+        {"$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiPolygon"},
+        {"$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/MultiSurface"}
+      ]
     }
   }
 }

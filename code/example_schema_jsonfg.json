@@ -76,7 +76,7 @@
                   "type": "null"
                 },
                 {
-                  "$ref": "https://beta.schemas.opengis.net/json-fg/geometry-objects.json#/$defs/Polyhedron"
+                  "$ref": "https://schemas.opengis.net/json-fg/geometry-object.json#/$defs/Polyhedron"
                 }
               ]
             },
@@ -134,7 +134,7 @@
       "$anchor": "Building_Core",
       "allOf": [
         {
-          "$ref": "https://beta.schemas.opengis.net/json-fg/feature.json"
+          "$ref": "https://schemas.opengis.net/json-fg/feature.json"
         },
         {
           "type": "object"
@@ -145,7 +145,7 @@
       "$anchor": "Parcel",
       "allOf": [
         {
-          "$ref": "https://beta.schemas.opengis.net/json-fg/feature.json"
+          "$ref": "https://schemas.opengis.net/json-fg/feature.json"
         },
         {
           "type": "object",
@@ -156,7 +156,7 @@
                   "type": "null"
                 },
                 {
-                  "$ref": "https://beta.schemas.opengis.net/json-fg/geometry-objects.json#/$defs/Polygon"
+                  "$ref": "https://bp.schemas.opengis.net/24-017r1/uml2json/1.0/schema_definitions.json#/$defs/SurfaceInJSONFG"
                 }
               ]
             },
@@ -199,7 +199,7 @@
       "$anchor": "Person",
       "allOf": [
         {
-          "$ref": "https://beta.schemas.opengis.net/json-fg/feature.json"
+          "$ref": "https://schemas.opengis.net/json-fg/feature.json"
         },
         {
           "type": "object",
